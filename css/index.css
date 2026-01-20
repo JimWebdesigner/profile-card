@@ -1,0 +1,105 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* font-family: ; */
+}
+
+:root {
+    --body-bg-color: linear-gradient(135deg, #0f172a, #1f2937, #0b0f19);
+    --profile-bg-color: rgba(255, 255, 255, 0.08);
+    --heading-color: #FEFEFE;
+    --desc-color: #A8A8A8;
+    --font1: "Akaya Telivigala", system-ui;
+    --font2: "Faustina", serif;
+    --verify-color: #54E354;
+    --border-color: rgba(255, 255, 255, 0.18);
+}
+
+body {
+    background: var(--body-bg-color);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile_card {
+    font-family: var(--font1);
+    height: 590px;
+    width: 360px;
+    padding: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 40px;
+    background: var(--profile-bg-color);  
+    backdrop-filter: blur(18px);            
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--border-color);    
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.2);
+}
+
+.profile_card > .profile_image img{
+    width: 100%;
+    object-fit: contain;
+    border-radius: 37px;
+    padding: 4px;
+}
+
+.profile_card > .profile_name > h2 {
+    padding: 10px 30px;
+    color: var(--heading-color);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    
+}
+
+.profile_card > .profile_desc {
+    padding-left: 30px;
+    padding-right: 30px;
+    color: var(--desc-color);
+    font-size: 15px !important;
+    text-align: justify;
+}
+
+.profile_card > .social_links {
+    padding: 20px 30px 30px 30px;
+    color: var(--heading-color);
+    font-family: var(--font2) !important;
+    display: flex;
+    gap: 20px;
+}
+
+.profile_card > .social_links > .link1 , .link2 , .link3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.profile_card > .social_links > .link3 > a > button {
+    font-family: var(--font1);
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: var(--profile-bg-color);
+    color: var(--heading-color);
+    height: 40px;
+    width: 110px;
+    border-radius: 20px;
+    /* box-shadow: 0px 0px 8px 0px var(--body-bg-color); */
+    background: rgba(255, 255, 255, 0.08);  
+    backdrop-filter: blur(18px);            
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255, 255, 255, 0.18);    
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.2);
+    cursor: pointer;
+}
